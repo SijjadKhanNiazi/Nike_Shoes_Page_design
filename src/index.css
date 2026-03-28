@@ -1,0 +1,166 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  margin: 0px;
+  padding: 0px;
+
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+body{
+  background-color: white;
+  margin: 0px;
+  padding:0px;
+  
+}
+.navbar{
+  height: 72px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+ul li{
+  text-decoration: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  color: #242424;
+  font-weight: 500;
+
+}
+ul{
+  gap: 24px;
+  display: flex;
+}
+.logo{
+  margin: 15px 0px 0px 85px;
+  width: 76px;
+  height: 43px;
+  left: 85px;
+  top: 15px;
+}
+.login-btn{
+  margin: 5px 85px 0px 0px;
+  height: 30px;
+  width: 90px;
+}
+.login-btn button{
+  background-color: #D01C28;
+  color: white;
+  font-weight: 500;
+  border: #D01C28;
+  height: 35px;
+  width: 90px;
+  margin-top: -20px;
+  border-radius: 2px;
+;
+}
+.login-btn button:hover{
+  cursor: pointer;
+  background-color: white;
+  border: 2px solid #D01C28;
+  color:#D01C28;
+
+}
+
+.hero{
+  display: flex;
+  margin: 40px 100px 100px 160px;
+  background-color: white;
+}
+.hero-text{
+  color: black;
+font-weight: 800;
+font-style: Bold;
+font-size: 60px;
+line-height: 102px;
+letter-spacing: 0%;
+margin-bottom: -30px;
+
+}
+.hero-description{
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+max-width: 70%;
+color:  #5A5959;
+margin-bottom: 40px;
+
+
+}
+.hero-btn{
+  display: flex;
+  gap: 40px;
+  margin-bottom: 20px;
+
+}
+
+.avail{
+  display: flex;
+  flex-direction: column;
+}
+
+.text{
+  color:#5A5959
+}
+.shop-now{
+   background-color: #D01C28;
+  color: white;
+  font-weight: 400;
+  border: #D01C28;
+  height: 40px;
+  width: 150px;
+  font-weight: 700;
+  font-size: x-large;
+  border-radius: 2px;
+}
+.shop-now:hover{
+  cursor: pointer;
+  background-color: white;
+  border: 2px solid #D01C28;
+  color:#D01C28;
+}
+.category{
+  border: 1px solid #5A5959;
+  height: 40px;
+  width: 150px;
+  background-color: white;
+  color:#5A5959;
+  font-weight: 700;
+  font-size: x-large;
+  border-radius: 2px;
+}
+.category:hover{
+  cursor: pointer;
+  background-color: #D01C28;
+  color: white;
+  font-weight: 400;
+  border: #D01C28;
+  height: 40px;
+  width: 150px;
+  font-weight: 700;
+  font-size: x-large;
+  border-radius: 2px;
+}
+
+.shoping-logos{
+  display: flex;
+  gap: 16px;
+  
+}
+
+.right{
+  margin-top: 20vh;
+}
